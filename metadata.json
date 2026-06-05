@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Báo cáo Sản xuất Google Sheets",
+  "description": "Hệ thống báo cáo sản xuất tự động cập nhật từ Google Sheets, so sánh Kế hoạch và Thực tế, hỗ trợ lọc theo mã dự án, xưởng và hạng mục.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
